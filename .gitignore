@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+.claude/
+*.xcodeproj/
+.DS_Store
+# local debugging screenshots
+dbg*.png
+# your own Claude Code plugins to bundle into the app (see Plugins/README.md)
+Plugins/*
+!Plugins/README.md
+RELEASE-CHECKLIST.md
